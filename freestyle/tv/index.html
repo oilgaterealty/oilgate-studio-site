@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1280, initial-scale=1" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="data:," />
+  <title></title>
+  <link rel="stylesheet" href="./main.css" />
+</head>
+<body>
+  <div id="tv-root" class="tv-root">
+    <div id="beat-glow" class="beat-glow" aria-hidden="true"></div>
+
+    <section id="stage-pair" class="stage stage-pair" aria-label="Pair TV">
+      <div id="qr-box" class="qr-box" role="img" aria-label="Pairing QR code"></div>
+      <button id="unlock-btn" class="tv-btn tv-btn-volt" type="button" aria-label="Unlock Sound">Sound</button>
+    </section>
+
+    <section id="stage-idle" class="stage stage-idle" aria-label="Select beat" hidden>
+      <header class="idle-top">
+        <h1 id="tv-brand" class="tv-brand"></h1>
+        <button id="tv-pair-btn" class="tv-btn tv-btn-surface" type="button" aria-label="Pair Phone">Pair</button>
+      </header>
+      <div id="tv-beats" class="tv-beats" role="listbox" aria-label="Beats"></div>
+    </section>
+
+    <section id="stage-count" class="stage stage-count" aria-label="Countdown" hidden>
+      <div id="count-num" class="count-num">4</div>
+    </section>
+
+    <section id="stage-live" class="stage stage-live" aria-label="Live take" hidden>
+      <header class="stage-top">
+        <div class="stage-left">
+          <span id="live-beat" class="stage-label"></span>
+          <div id="live-pips" class="pips" aria-hidden="true">
+            <span class="pip"></span>
+            <span class="pip"></span>
+            <span class="pip"></span>
+            <span class="pip"></span>
+          </div>
+        </div>
+        <div class="tv-meter" aria-hidden="true">
+          <div id="live-meter" class="tv-meter-fill"></div>
+        </div>
+      </header>
+      <div class="lyric-stage">
+        <div id="live-pulse" class="pulse-ring" aria-hidden="true"></div>
+        <p id="live-prev" class="lyric-prev"></p>
+        <p id="live-curr" class="lyric-curr"></p>
+      </div>
+    </section>
+
+    <section id="stage-play" class="stage stage-play" aria-label="Playback" hidden>
+      <header class="stage-top">
+        <div class="stage-left">
+          <span id="play-section" class="stage-label"></span>
+          <div id="play-pips" class="pips" aria-hidden="true">
+            <span class="pip"></span>
+            <span class="pip"></span>
+            <span class="pip"></span>
+            <span class="pip"></span>
+          </div>
+        </div>
+        <div class="stage-right">
+          <span id="play-clock" class="play-clock">00:00</span>
+        </div>
+      </header>
+      <div class="lyric-stage">
+        <p id="play-prev" class="lyric-prev"></p>
+        <p id="play-curr" class="lyric-curr"></p>
+        <p id="play-next" class="lyric-next"></p>
+      </div>
+    </section>
+  </div>
+
+  <script defer src="/freestyle/config.js"></script>
+    <script defer src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+[
+  {"id": "trap_dark", "title": "Trap", "file": "trap_dark.ogg", "bpm": 140, "firstBeat": 0, "bars": 76},
+  {"id": "boombap_soul", "title": "Boom Bap", "file": "boombap_soul.ogg", "bpm": 90, "firstBeat": 0, "bars": 48},
+  {"id": "westcoast_bounce", "title": "West Coast", "file": "westcoast_bounce.ogg", "bpm": 96, "firstBeat": 0, "bars": 52},
+  {"id": "drill_slide", "title": "Drill", "file": "drill_slide.ogg", "bpm": 142, "firstBeat": 0, "bars": 76},
+  {"id": "smooth_lofi", "title": "Smooth", "file": "smooth_lofi.ogg", "bpm": 84, "firstBeat": 0, "bars": 44},
+  {"id": "anthem_brass", "title": "Anthem", "file": "anthem_brass.ogg", "bpm": 100, "firstBeat": 0, "bars": 52}
+]
