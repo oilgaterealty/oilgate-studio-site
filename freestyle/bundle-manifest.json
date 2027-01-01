@@ -1,12 +1,12 @@
 {
   "upstreamRepo": "oilgaterealty/oilgate-music",
   "upstreamPath": "apps/freestyle",
-  "upstreamCommit": "ec7b7c9fce0aea367fd24a5cbbca09225dbc82ed",
+  "upstreamCommit": "fb230fed7a161cf34f2d0ea248f4fcd5b3f6b7f9",
   "protocolVersion": "fs-v1",
   "bundles": {
     "public/freestyle/main.js": {
-      "sha256": "4f57b0d0bf56ed96edc883ed4734720e995094a3a54dbe28d00cb645a81e70a2",
-      "bytes": 271772
+      "sha256": "3b2f107770c45741533908edb4da803495f789abb798ba1ee07cfffd2c143d19",
+      "bytes": 275151
     },
     "public/freestyle/tv/main.js": {
       "sha256": "7b731f8cdbbbe6097e0cd4c2156811d8849e44c52cbc72f0c77c393ccef86d60",
