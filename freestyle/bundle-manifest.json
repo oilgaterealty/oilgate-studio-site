@@ -5,8 +5,8 @@
   "protocolVersion": "fs-v1",
   "bundles": {
     "public/freestyle/main.js": {
-      "sha256": "3b2f107770c45741533908edb4da803495f789abb798ba1ee07cfffd2c143d19",
-      "bytes": 275151
+      "sha256": "4966aed10e16ab9e52cec50b6e7e0b23f975a658940916589d2c9b61ba5dd6d3",
+      "bytes": 275642
     },
     "public/freestyle/tv/main.js": {
       "sha256": "7b731f8cdbbbe6097e0cd4c2156811d8849e44c52cbc72f0c77c393ccef86d60",
